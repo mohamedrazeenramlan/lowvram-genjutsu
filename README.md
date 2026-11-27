@@ -294,6 +294,18 @@ Be patient It Takes some time but you will see results and by doing some setting
 
  Thank Y0u!!!
 
+Credits & License
+
+Base Model: MiniMax-H3 (MiniMax Community License)
+Character Swap Adaptation: Viggle-Animate community work
+ComfyUI: Comfy Anonymous & contributors
+This repository: MIT License (for the workflows and documentation only)
+
+Disclaimer
+This project is for educational and research purposes.
+
+Always respect the original model licenses and do not use generated content for commercial purposes without checking the upstream licenses.
+
 
 
 
