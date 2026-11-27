@@ -32,17 +32,21 @@ This repository focuses on making high-quality video character swap possible on 
 | OS              | Windows 10/11 or Linux | Linux preferred |
 
 **Tested on:** RTX 3060 Laptop 6GB + 16GB RAM
----Phase 1 — Install ComfyUI
+
+Phase 1 — Install ComfyUI
+
 Go to the official ComfyUI releases page:
 
 [github.com/comfyanonymous/ComfyUI/releases](https://github.com/comfyanonymous/ComfyUI/releases)
 
 Download the latest Windows portable NVIDIA version:
-Look for the file named something like:
+Look for the file named :
+
 ComfyUI_windows_portable_nvidia.7z
-(Choose the one for modern NVIDIA cards / CUDA 13 if there are multiple).
+
 
 Extract the .7z file using 7-Zip
+
 Extract it to a simple path, for example:
 
 C:\ComfyUI
@@ -53,12 +57,10 @@ C:\ComfyUI
 Inside the extracted folder you should see:
 
 run_nvidia_gpu.bat
-ComfyUI folder
-python_embeded folder
-etc.
-Double-click run_nvidia_gpu.bat.
 
-A black command window will open and start loading. Wait until you see a line like:
+Run run_nvidia_gpu.bat.
+
+A command window will open and start loading. Wait until you see a line like:
 To see the GUI go to: http://127.0.0.1:8188
 
 Open your browser and go to:
@@ -67,10 +69,12 @@ Open your browser and go to:
 
 Phase 2 — Install Manager + Required Custom Nodes
 We will install ComfyUI Manager first (makes everything easier), then the Viggle Animate nodes.
+
 Step 1: Install ComfyUI Manager
 
 Close ComfyUI completely (close the browser tab and the black command window).
-Open File Explorer and go to your ComfyUI folder (example: C:\ComfyUI).
+
+Open File Explorer and go to your ComfyUI folder 
 
 Go inside the folder:
 
@@ -78,27 +82,35 @@ ComfyUI\custom_nodes
 
 In the address bar of File Explorer, type cmd and press Enter.
 
-A command window will open in that folder.
+Command window will open in that folder.
 
 Paste this command and press Enter:
+
 
 git clone https://github.com/ltdrdata/ComfyUI-Manager.git
 
 
 Wait until it finishes.
 Close the command window.
+
 Start ComfyUI again by double-clicking run_nvidia_gpu.bat.
+
 Once the interface loads in the browser, look at the Top. You should now see a new button called Manager.
+
 <img width="1888" height="856" alt="image" src="https://github.com/user-attachments/assets/8ba53c09-691e-4b5e-b368-b24a096ac0a9" />
 
 Step 2: Install the Viggle Animate nodes
 
 Click the Manager button.
+
 Click Install Custom Nodes.
+
 In the search box, type:
 
 Viggle-Animate-H3
-Find ComfyUI-Viggle-Animate-H3 (by Saganaki22) and click Install.
+
+Find  ComfyUI-Viggle-Animate-H3 (by Saganaki22)  and click Install.
+
 After it installs, click Restart (or close ComfyUI and start it again with run_nvidia_gpu.bat)
 
 IF you find any don't panic! 
@@ -113,7 +125,7 @@ In the address bar type cmd and press Enter.
 
 Paste this command and press Enter:
 
-Bashgit clone https://github.com/Saganaki22/ComfyUI-Viggle-Animate-H3.git
+git clone https://github.com/Saganaki22/ComfyUI-Viggle-Animate-H3.git
 
 Wait until it finishes.
 Start ComfyUI again with run_nvidia_gpu.bat.
@@ -184,7 +196,7 @@ Look for the node that loads the Viggle model (usually called Load Diffusion Mod
 Click the dropdown in that node.
 Select the Viggle model you already put in the checkpoints folder.
 
-Another Shock Boom! You need to download some missing files! don't worry remember patience is the key!
+Another Shock Boom! You need to download some missing files! Remember patience is the key!
 
 go to :
 
@@ -194,17 +206,23 @@ go to the files and versions.
 
 find
 
-minimax_h3_ref2va_viggle_pruned_int8_convrot.safetensors   
+minimax_h3_ref2va_viggle_pruned_int8_convrot.safetensors  
+
 viggle_animate_dmd_lora_r64.safetensors
+
 fixed_embed_fwd_anyframe.safetensors
+
 minimax_h3_video_vae_int8_convrot.safetensors ( https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/vae )
 
 download them
 put them in 
 
 ComfyUI\models\diffusion_models
+
 ComfyUI\models\loras
+
 ComfyUI\models\text_cond
+
 ComfyUI\models\vae
 
 respectively
@@ -212,24 +230,28 @@ respectively
 Restart ComfyUI
 
 Close ComfyUI completely.
+
 Run 
 
 run_nvidia_gpu.bat 
 
 again.
+
 Wait until it fully loads.
 
-Its show some missing several important custom node packs. We need to install them.
+It will show some missing several important custom node packs. We need to install them.
 
 after installing them you might missing or dont have link for "taeh3.safetensors"
- go to 
+
+go to 
  
- https://huggingface.co/Kijai/MiniMax-H3-TAE/tree/main/vae_approx
+https://huggingface.co/Kijai/MiniMax-H3-TAE/tree/main/vae_approx
 
- find it and download it. 
- put it in:
+find it and download it. 
 
- ComfyUI\models\vae_approx
+put it in:
+
+ComfyUI\models\vae_approx
 
 
  Congrats ! Finally we reached the end
